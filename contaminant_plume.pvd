@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<VTKFile type="Collection" version="0.1">
+  <Collection>
+    <DataSet timestep="0.0" file="plume_0000.vtk"/>
+    <DataSet timestep="405.6" file="plume_0001.vtk"/>
+    <DataSet timestep="811.1" file="plume_0002.vtk"/>
+    <DataSet timestep="1216.7" file="plume_0003.vtk"/>
+    <DataSet timestep="1622.2" file="plume_0004.vtk"/>
+    <DataSet timestep="2027.8" file="plume_0005.vtk"/>
+    <DataSet timestep="2433.3" file="plume_0006.vtk"/>
+    <DataSet timestep="2838.9" file="plume_0007.vtk"/>
+    <DataSet timestep="3244.4" file="plume_0008.vtk"/>
+    <DataSet timestep="3650.0" file="plume_0009.vtk"/>
+  </Collection>
+</VTKFile>
